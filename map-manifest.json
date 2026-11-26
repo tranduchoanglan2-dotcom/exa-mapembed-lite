@@ -1148,22 +1148,37 @@
         107
       ]
     },
-    "exa-north-south": {
+    "exa-north": {
       "type": "route",
       "dots": [
         3,
+        5,
+        141
+      ],
+      "hasLine": true,
+      "bbox": {
+        "x": 419.25,
+        "y": 226.5,
+        "w": 362.75,
+        "h": 153.25
+      },
+      "source": "436:14472 (436:14635, 436:14638)"
+    },
+    "exa-south": {
+      "type": "route",
+      "dots": [
         4,
         5,
         141
       ],
       "hasLine": true,
       "bbox": {
-        "x": 419.83,
-        "y": 227.27,
-        "w": 361.9,
-        "h": 174.38
+        "x": 419.5,
+        "y": 270.75,
+        "w": 359.5,
+        "h": 131.75
       },
-      "source": "436:14472"
+      "source": "436:14472 (436:14634, 2500:9699)"
     },
     "exa-meridian": {
       "type": "route",
@@ -1213,5 +1228,5 @@
       "source": "2658:17870"
     }
   },
-  "_source": "Route geometry aligned to individual Subsea Systems artwork in Figma Working Space: 1097:8667, 436:8948, 436:14472, 436:18086, 2459:11688, 436:21802, 436:16279, 2395:116507. Myrtle Beach and Santander markers/labels from Home artwork 1037:131331. Marea route and label from Home artwork 2658:17870 / 2658:19450 (Figma, Oct 2026); second Genoa-Milan line 2658:17810."
+  "_source": "Route geometry aligned to individual Subsea Systems artwork in Figma Working Space: 1097:8667, 436:8948, 436:14472, 436:18086, 2459:11688, 436:21802, 436:16279, 2395:116507. Myrtle Beach and Santander markers/labels from Home artwork 1037:131331. Marea route and label from Home artwork 2658:17870 / 2658:19450 (Figma, Oct 2026); second Genoa-Milan line 2658:17810. EXA North & South split into exa-north / exa-south for RP-2714 (Nov 2026); North label \"h\" restored (was \"Nort\")."
 }
